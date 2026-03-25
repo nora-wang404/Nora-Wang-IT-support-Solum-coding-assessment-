@@ -1,0 +1,38 @@
+Facility_Name,State,Year,Month,Mortality_Rate
+Alpha Dialysis Center,NSW,2022,1,12.1
+Alpha Dialysis Center,NSW,2022,2,11.9
+Alpha Dialysis Center,NSW,2022,3,12.8
+Alpha Dialysis Center,NSW,2023,1,12.5
+Alpha Dialysis Center,NSW,2023,2,11.8
+Alpha Dialysis Center,NSW,2023,3,13.2
+Alpha Dialysis Center,NSW,2024,1,11.0
+Beta Kidney Clinic,VIC,2022,1,9.0
+Beta Kidney Clinic,VIC,2022,2,9.4
+Beta Kidney Clinic,VIC,2023,1,9.3
+Beta Kidney Clinic,VIC,2023,2,10.1
+Beta Kidney Clinic,VIC,2023,3,9.8
+Beta Kidney Clinic,VIC,2024,1,8.7
+Gamma Health Facility,QLD,2022,1,13.5
+Gamma Health Facility,QLD,2023,1,14.0
+Gamma Health Facility,QLD,2023,2,13.5
+Gamma Health Facility,QLD,2023,3,15.2
+Gamma Health Facility,QLD,2024,1,14.5
+Delta Medical Center,NSW,2022,1,9.2
+Delta Medical Center,NSW,2023,1,8.9
+Delta Medical Center,NSW,2023,2,9.5
+Delta Medical Center,NSW,2023,3,9.1
+Delta Medical Center,WA,2024,1,8.5
+Epsilon Care Unit,VIC,2022,1,10.8
+Epsilon Care Unit,VIC,2023,1,11.2
+Epsilon Care Unit,VIC,2023,2,10.9
+Epsilon Care Unit,VIC,2023,3,11.5
+Zeta Renal Clinic,QLD,2022,1,13.2
+Zeta Renal Clinic,QLD,2023,1,13.8
+Zeta Renal Clinic,QLD,2023,2,14.1
+Zeta Renal Clinic,QLD,2023,3,13.9
+Omega Dialysis,SA,2023,1,7.5
+Omega Dialysis,SA,2023,2,7.8
+Omega Dialysis,SA,2023,3,8.0
+Pi Kidney Care,TAS,2023,1,16.2
+Pi Kidney Care,TAS,2023,2,15.9
+Pi Kidney Care,TAS,2023,3,16.5
